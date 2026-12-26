@@ -2,10 +2,10 @@
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>うちの取扱説明書</title>
-<meta name="claude:search" content="家の家電と設備の取扱説明書を、部屋ごとにならべたリンク集。製品名や「お手入れ」「故障」などのことばで探し、ボタンを押すとメーカーの説明書が開く。大きな家の形の画面に製品の絵がならび、押すとぷるんと動いて、その説明書の場所へ進む。取説まとめ、マニュアル一覧。">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
+<meta name="claude:search" content="家の家電と設備の取扱説明書を、部屋ごとにならべたリンク集。製品名や「お手入れ」「故障」などのことばで探し、ボタンを押すとメーカーの説明書が開く。にっこりした家のキャラクターの下に製品のイラストがならび、押すとぷるんと動いて、その説明書の場所へ進む。取説まとめ、マニュアル一覧。">
+<meta name="apple-mobile-web-app-title" content="取扱説明書"><link rel="icon" sizes="192x192" href="img/icon-192.png"><link rel="apple-touch-icon" href="img/icon-180.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&display=swap">
 <style>
-:root{color-scheme:light dark;--sky:light-dark(#a6dcf2,#0f1d3a);--ink:light-dark(#1b2a4a,#eef3ff);--sub:light-dark(#51607f,#b3c0dd);--wall:light-dark(#fff,#1c2b4d);--roof:light-dark(#24407c,#3558a6);--line:light-dark(#dbe3f0,#33456f);--btn:light-dark(#24407c,#ffd75e);--btnt:light-dark(#fff,#1b2a4a);--grass:light-dark(#79c267,#2c5b3a)}
+:root{color-scheme:light dark;--sky:light-dark(#a6dcf2,#2f5487);--ink:light-dark(#1b2a4a,#eef3ff);--sub:light-dark(#51607f,#b3c0dd);--wall:light-dark(#fff,#1c2b4d);--roof:light-dark(#24407c,#3558a6);--line:light-dark(#dbe3f0,#33456f);--btn:light-dark(#24407c,#ffd75e);--btnt:light-dark(#fff,#1b2a4a);--grass:light-dark(#79c267,#2c5b3a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--sky);color:var(--ink);font:500 16px/1.6 "Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;overflow-x:clip;touch-action:manipulation}
@@ -16,7 +16,7 @@ a{color:inherit;touch-action:manipulation}
 <style>
 .house{max-width:1080px;margin:auto;padding:46px 16px 0}
 .head{position:relative;transform-origin:50% 100%;animation:pop .9s both}
-.smoke{position:absolute;left:79%;top:4px}
+.smoke{position:absolute;left:73.8%;top:-6px}
 .smoke i{position:absolute;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#fff;opacity:0;animation:puff 3.6s linear infinite}
 .smoke i:nth-child(2){animation-delay:1.2s}.smoke i:nth-child(3){animation-delay:2.4s}
 @keyframes puff{0%{opacity:0;transform:scale(.3)}15%{opacity:.9}100%{opacity:0;transform:translate(18px,-46px) scale(1.5)}}
@@ -27,11 +27,16 @@ a{color:inherit;touch-action:manipulation}
 .go,.more,#up,.find button{transition:transform .45s cubic-bezier(.3,2.6,.5,1)}
 .go:active{transform:scale(1.04,.86);transition-duration:.08s}
 .ic{cursor:pointer}h1{cursor:pointer}
-#up{position:fixed;z-index:3;right:16px;bottom:18px;width:56px;height:56px;border-radius:50%;background:#ffd75e;display:grid;place-items:center;box-shadow:0 3px 0 #1b2a4a;transform:scale(0);visibility:hidden;transition:transform .45s cubic-bezier(.3,2.2,.5,1),visibility .2s}
+#up{position:fixed;z-index:3;right:16px;bottom:18px;width:62px;height:62px;border-radius:50%;background:#ffd75e;display:grid;place-items:center;box-shadow:0 3px 0 #1b2a4a;transform:scale(0);visibility:hidden;transition:transform .45s cubic-bezier(.3,2.2,.5,1),visibility .2s}
 #up.on{transform:none;visibility:visible}
-#up svg{width:36px;height:36px;fill:#fff;stroke:#1b2a4a;stroke-width:2.4;stroke-linejoin:round;stroke-linecap:round}
-.roof{display:block;width:calc(100% + 16px);margin:0 -8px -1px;height:clamp(84px,15vw,150px)}
-.top{background:var(--roof);color:#fff;margin:0 -8px;padding:0 18px 20px;text-align:center}
+#up img{width:48px;height:auto}
+.chr{position:relative;width:min(66vw,300px);margin:0 auto -5px;cursor:pointer;transform-origin:50% 100%;animation:breath 3.2s ease-in-out 1.2s infinite}
+.chr img{display:block;width:100%;height:auto}
+.eye{position:absolute;left:42.7%;top:56.3%;width:4.6%;aspect-ratio:1;margin:-2.3% 0 0 -2.3%;border-radius:50%;background:linear-gradient(#fff 42%,#0e2142 42% 62%,#fff 62%);opacity:0;animation:blink 4.2s linear 2s infinite}
+.eye.r{left:57%}
+@keyframes blink{0%,94%,100%{opacity:0}95%,99%{opacity:1}}
+@keyframes breath{0%,100%{transform:none}50%{transform:scale(1.025,.965)}}
+.top{background:var(--roof);border-radius:26px 26px 0 0;padding-top:20px!important;color:#fff;margin:0 -8px;padding:0 18px 20px;text-align:center}
 h1{font-weight:900;font-size:clamp(32px,6vw,46px);line-height:1.15;margin:0 0 14px}
 .find{display:flex;gap:8px;max-width:560px;margin:auto}
 .find input{flex:1;height:50px;border:0;border-radius:25px;padding:0 20px;font:inherit;background:#fff;color:#1b2a4a}
@@ -40,22 +45,22 @@ h1{font-weight:900;font-size:clamp(32px,6vw,46px);line-height:1.15;margin:0 0 14
 .find button[hidden]{display:none}
 #win{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:8px;max-width:860px;margin:18px auto 0}
 #win a{display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 2px 7px;border-radius:12px;background:var(--c);color:#1b2a4a;font-size:13px;font-weight:700;line-height:1.25;text-decoration:none}
-#win svg{width:32px;height:32px;fill:#fff;stroke:#1b2a4a;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+#win img{width:54px;height:54px}
 #win[hidden]{display:none}
 article{scroll-margin-top:10px}
 #none{background:var(--wall);margin:0;padding:28px 20px;text-align:center}
 </style>
 <div class="house">
-<div id="top" class="head"><div class="smoke" aria-hidden="true"><i></i><i></i><i></i></div><svg class="roof" viewBox="0 0 400 100" preserveAspectRatio="none" aria-hidden="true"><path d="M300 12h34v60h-34z" fill="#e8674f"/><path d="M0 100 200 4 400 100z" fill="var(--roof)"/></svg>
+<div id="top" class="head"><div class="chr" id="chr"><div class="smoke" aria-hidden="true"><i></i><i></i><i></i></div><img src="img/house.webp" width="800" height="618" alt="にっこりした家のキャラクター"><b class="eye"></b><b class="eye r"></b></div>
 <header class="top"><h1>うちの取扱説明書</h1>
 <div class="find"><input id="q" type="search" placeholder="例：エアコン、お手入れ、故障" aria-label="説明書をさがす" autocomplete="off"><button id="clr" type="button" hidden>消す</button></div><nav id="win" aria-label="製品の一覧"></nav></header></div>
 <style>
 .room{background:var(--wall);margin:0;padding-bottom:10px}
 .room h2{margin:0;padding:9px 20px;font-size:21px;font-weight:900;line-height:1.3;color:#1b2a4a;background:var(--c)}
 .items{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:0 32px;padding:0 20px}
-article{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:58px minmax(0,1fr);gap:4px 14px;align-content:start}
-.ic{width:58px;height:58px;border-radius:16px;background:var(--c);display:grid;place-items:center}
-.ic svg{width:38px;height:38px;fill:#fff;stroke:#1b2a4a;stroke-width:2.2;stroke-linejoin:round;stroke-linecap:round}
+article{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 14px;align-content:start}
+.ic{width:76px;height:76px;border-radius:20px;background:var(--c);display:grid;place-items:center}
+.ic img{width:62px;height:62px;display:block}
 h3{margin:0;font-size:19px;font-weight:900;line-height:1.35}
 .md{margin:2px 0 0;font-size:14px;color:var(--sub);overflow-wrap:anywhere}
 .bd{grid-column:1/-1}
@@ -68,27 +73,10 @@ h3{margin:0;font-size:19px;font-weight:900;line-height:1.35}
 footer{background:var(--grass);color:light-dark(#14301b,#e6f5e6);padding:20px max(20px,calc(50vw - 520px)) 36px;font-size:14px}
 footer p{margin:0 0 4px}
 </style>
-<main id="m"></main><a id="up" href="#top" aria-label="いちばん上へもどる"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 20 20 6l15 14M10 17v17h20V17"/><path d="M20 29v-8m-4 3 4-4 4 4" fill="none"/></svg></a><p id="none" hidden>見つかりませんでした。ことばを短くしてみてください。</p>
+<main id="m"></main><a id="up" href="#top" aria-label="いちばん上へもどる"><img src="img/house.webp" width="800" height="618" alt=""></a><p id="none" hidden>見つかりませんでした。ことばを短くしてみてください。</p>
 </div>
 <footer><p>ボタンを押すと、メーカーなどのサイトの説明書が開きます。見るにはインターネットが必要です。</p><p>「何ページ」は説明書に印刷されているページ番号です。リンクは2026年12月26日に調べました。</p></footer>
 <script>{
-const I={
-fridge:'<rect x="9" y="3" width="22" height="34" rx="3"/><path d="M9 16h22M9 27h22M13 8v4M13 20v3"/>',
-range:'<rect x="3" y="8" width="34" height="24" rx="3"/><rect x="7" y="12" width="19" height="16" rx="2"/><path d="M31 14v0M31 20v0M31 26v0"/>',
-dish:'<rect x="6" y="4" width="28" height="32" rx="3"/><path d="M6 12h28M11 8h6"/><circle cx="20" cy="24" r="7"/><circle cx="20" cy="24" r="3"/>',
-sink:'<path d="M3 20h34v15H3zM20 20v15M8 20v4h8v-4"/><path d="M12 20V9a5 5 0 0 1 10 0v2" fill="none"/>',
-cup:'<path d="M7 14h20v12a8 8 0 0 1-8 8h-4a8 8 0 0 1-8-8z"/><path d="M27 17h3a4 4 0 0 1 0 9h-3M13 4v5M20 4v5" fill="none"/>',
-bath:'<path d="M4 20h32v5a9 9 0 0 1-9 9H13a9 9 0 0 1-9-9z"/><path d="M13 5c-3 3 3 5 0 9M21 5c-3 3 3 5 0 9M29 5c-3 3 3 5 0 9" fill="none"/>',
-fan:'<rect x="4" y="5" width="32" height="13" rx="2"/><path d="M9 10h22M9 14h22"/><path d="M12 23c-3 4 3 6 0 11M20 23c-3 4 3 6 0 11M28 23c-3 4 3 6 0 11" fill="none"/>',
-tap:'<path d="M22 36V18h-9a5 5 0 0 0-5 5v2h5v-2h3v13zM16 12h14l3-5H19z" /><path d="M10 29v3" fill="none"/>',
-ac:'<rect x="3" y="7" width="34" height="15" rx="3"/><path d="M8 17h24"/><path d="M11 27c-2 3 2 4 0 7M20 27c-2 3 2 4 0 7M29 27c-2 3 2 4 0 7" fill="none"/>',
-tv:'<rect x="3" y="6" width="34" height="23" rx="3"/><path d="M12 35h16M20 29v6"/>',
-fish:'<path d="M27 20c-5-9-16-9-22 0 6 9 17 9 22 0zM27 20l9-7v14z"/><path d="M12 18v0"/>',
-stove:'<rect x="11" y="6" width="18" height="22" rx="4"/><path d="M5 30h30v5H5zM11 11h18M11 24h18M9 30l2-2h18l2 2"/><path d="M20 14c4 3 4 7 0 8-4-1-4-5 0-8z"/>',
-circ:'<path d="M12 36h16M20 30v6"/><circle cx="20" cy="17" r="13"/><path d="M20 17c-1-5 2-9 6-8 1 4-2 7-6 8zM20 17c5 1 7 5 4 8-4 0-6-4-4-8zM20 17c-4 4-9 3-10-1 3-3 8-2 10 1z"/>',
-vac:'<path d="M33 4 21 21" fill="none"/><path d="m26 7 7-4 4 5-7 7zM22 14l6 5-9 12-6-5z"/><path d="m14 30-5 5M4 32l9 5" fill="none"/>',
-door:'<rect x="4" y="6" width="19" height="28" rx="3"/><rect x="7" y="10" width="13" height="10"/><rect x="27" y="13" width="10" height="16" rx="2"/><circle cx="32" cy="18" r="2"/><path d="M8 26h2M13 26h2M18 26h1"/>',
-car:'<path d="M3 10 37 5v4L3 14zM7 13v22M34 9v26" /><path d="M11 32v-6l3-6h12l4 6v6z"/><circle cx="16" cy="32" r="2.5"/><circle cx="25" cy="32" r="2.5"/>'};
 const Y='https://cache.ymall.jp/image/ymdweb/pc/common/pdf/y-select/',T='https://www.takara-standard.co.jp/',W='https://www.mitsubishielectric.co.jp/';
 const R=[
 ['台所','#ffcf4a',[
@@ -102,7 +90,7 @@ const R=[
 {i:'fan',n:'浴室乾燥・暖房・換気',k:'バスカラット 風呂',m:'三菱電機 バスカラット24 V-141BZ／V-241BZタイプ',u:'https://dl.mitsubishielectric.co.jp/dl/ldg/wink/ssl/wink_doc/m_contents/wink/FAN_IB/2202875h19001_ib.pdf',l:[['V-141BZの製品ページ',W+'ldg/wink/ssl/displayProduct.do?pid=197371&ccd=1040141210']],t:'開くのは近い型 V-141BZ5・V-241BZ5 の説明書です。冊子の番号は 2202875H22701。'},
 {i:'tap',n:'洗面の水栓',k:'蛇口 シャワー',m:'パナソニック シングルレバー式混合水栓 GQC01／PN-S22341',u:'https://jpn.faq.panasonic.com/app/answers/detail/a_id/103699/',b:'説明書のさがし方を開く',f:['給湯は60℃以下で使う','シャワーヘッドやホースを水につけたままにしない'],t:'PDFを直接開けるページは見つかっていません。開いた先で、水栓の品番を入れてさがします。'}]],
 ['リビング・部屋','#ff9a80',[
-{i:'ac',n:'エアコン（日立）',k:'白くまくん',m:'RAS-WM5625DE5・2025年製',u:'https://kadenfan.hitachi.co.jp/support/raj/item/docs/ras_wm2225se5_b_tori.pdf',l:[['据付説明書など','https://kadenfan.hitachi.co.jp/support/raj/item/RAS-WM5625DE5/manual.html']],p:[['運転のしかた',9],['タイマー',12],['お手入れ',22],['お困りのとき',26]]},
+{i:'accool',n:'エアコン（日立）',k:'白くまくん',m:'RAS-WM5625DE5・2025年製',u:'https://kadenfan.hitachi.co.jp/support/raj/item/docs/ras_wm2225se5_b_tori.pdf',l:[['据付説明書など','https://kadenfan.hitachi.co.jp/support/raj/item/RAS-WM5625DE5/manual.html']],p:[['運転のしかた',9],['タイマー',12],['お手入れ',22],['お困りのとき',26]]},
 {i:'ac',n:'エアコン（RIAIR）',k:'リエア ヤマダ',m:'YHA-M22P／M25P／M28P／MV40P2／MV56P2／MV63P2',u:Y+'203/YHAM22P_M25P_M28P_MV40P2_MV56P2_MV63P2.pdf',p:[['使いかた',12],['タイマー',18],['お手入れ',23],['ランプが点滅',31],['故障かな',33]]},
 {i:'tv',n:'テレビ',m:'REGZA レグザ 43E350M',u:'https://cs.regza.com/document/manual/100092_04r1.pdf',l:[['くわしい操作ガイド','https://cs.regza.com/document/manual/100085_02r2.pdf'],['サポート','https://www.regza.com/support/tv/e350m']],p:[['録画機器をつなぐ',21],['ネットにつなぐ',23],['リモコンの準備',25],['症状から調べる',37]]},
 {i:'stove',n:'石油ストーブ',m:'コロナ SL-66D2',u:'https://www.corona.co.jp/support/download/manual/index.html',b:'説明書の検索を開く',f:['給油はかならず火を消してから','寝るとき・出かけるときは消す。ときどき換気する','替えしんは SL-221'],t:'開いた先で「SL-66D2」と半角の大文字で入れてさがします。'},
@@ -116,16 +104,16 @@ const e=s=>s.replace(/&/g,'&amp;').replace(/"/g,'&quot;'),A='target="_blank" rel
 const m=document.getElementById('m'),q=document.getElementById('q'),c=document.getElementById('clr'),no=document.getElementById('none');
 const S={'エコキュート':'エコ キュート','食器洗い乾燥機':'食洗機','コーヒーマシン':'コーヒー','システムキッチン':'キッチン','浴室乾燥・暖房・換気':'浴室乾燥','エアコン（日立）':'エアコン 日立','エアコン（RIAIR）':'エアコン RIAIR','水槽のフィルター':'水槽','テレビドアホン':'ドアホン','石油ストーブ':'ストーブ','サーキュレーター':'サーキュ レーター'};
 const win=document.getElementById('win');let z=0;for(const g of R)for(const x of g[2])x.id='p'+(++z);
-win.innerHTML=R.map(g=>g[2].map(x=>`<a href="#${x.id}" style="--c:${g[1]};--i:${x.id.slice(1)}"><svg viewBox="0 0 40 40" aria-hidden="true">${I[x.i]}</svg><span>${(S[x.n]||x.n).split(' ').join('<br>')}</span></a>`).join('')).join('');
-m.innerHTML=R.map(([r,col,a])=>`<section class="room" style="--c:${col}"><h2>${r}</h2><div class="items">${a.map(x=>`<article id="${x.id}" data-k="${e([r,x.n,x.k||'',x.m,(x.p||[]).map(p=>p[0]).join(' '),(x.f||[]).join(' ')].join(' '))}"><span class="ic"><svg viewBox="0 0 40 40" aria-hidden="true">${I[x.i]}</svg></span><div><h3>${x.n}</h3><p class="md">${x.m}</p></div><div class="bd">${x.f?`<ul class="tip">${x.f.map(f=>`<li>${f}</li>`).join('')}</ul>`:''}${x.p?`<ul class="pg">${x.p.map(p=>`<li>${p[0]} <b>${p[1]}ページ</b></li>`).join('')}</ul>`:''}<a class="go" href="${e(x.u)}" ${A}>${x.b||'説明書を開く'}</a>${(x.l||[]).map(l=>`<a class="more" href="${e(l[1])}" ${A}>${l[0]}</a>`).join('')}${x.t?`<p class="nt">${x.t}</p>`:''}</div></article>`).join('')}</div></section>`).join('');
+win.innerHTML=R.map(g=>g[2].map(x=>`<a href="#${x.id}" style="--c:${g[1]};--i:${x.id.slice(1)}"><img src="img/${x.i}.webp" width="240" height="240" alt=""><span>${(S[x.n]||x.n).split(' ').join('<br>')}</span></a>`).join('')).join('');
+m.innerHTML=R.map(([r,col,a])=>`<section class="room" style="--c:${col}"><h2>${r}</h2><div class="items">${a.map(x=>`<article id="${x.id}" data-k="${e([r,x.n,x.k||'',x.m,(x.p||[]).map(p=>p[0]).join(' '),(x.f||[]).join(' ')].join(' '))}"><span class="ic"><img src="img/${x.i}.webp" width="240" height="240" alt=""></span><div><h3>${x.n}</h3><p class="md">${x.m}</p></div><div class="bd">${x.f?`<ul class="tip">${x.f.map(f=>`<li>${f}</li>`).join('')}</ul>`:''}${x.p?`<ul class="pg">${x.p.map(p=>`<li>${p[0]} <b>${p[1]}ページ</b></li>`).join('')}</ul>`:''}<a class="go" href="${e(x.u)}" ${A}>${x.b||'説明書を開く'}</a>${(x.l||[]).map(l=>`<a class="more" href="${e(l[1])}" ${A}>${l[0]}</a>`).join('')}${x.t?`<p class="nt">${x.t}</p>`:''}</div></article>`).join('')}</div></section>`).join('');
 const still=matchMedia('(prefers-reduced-motion:reduce)');
 const boing=(el,k=1,o='50% 50%')=>{if(!el||still.matches||!el.animate)return;el.style.transformOrigin=o;const f=(x,y,t)=>({transform:`scale(${1+x*k},${1+y*k})`,offset:t,easing:'ease-in-out'});
 el.animate([f(0,0,0),f(.22,-.24,.16),f(-.15,.2,.36),f(.1,-.1,.54),f(-.05,.06,.72),f(.02,-.02,.87),f(0,0,1)],{duration:750})};
-win.addEventListener('click',v=>{const a=v.target.closest('a');if(!a)return;boing(a);const t=document.querySelector(a.getAttribute('href')+' .ic');setTimeout(()=>boing(t,1.6),650)});
+win.addEventListener('click',v=>{const a=v.target.closest('a');if(!a)return;boing(a);const t=document.querySelector(a.getAttribute('href')+' .ic');setTimeout(()=>boing(t,1.5),650)});
 m.addEventListener('click',v=>{const t=v.target.closest('.ic,.go');if(t)boing(t,t.matches('.go')?.35:1.4)});
-document.querySelector('h1').addEventListener('click',()=>boing(document.querySelector('.head'),.3,'50% 100%'));
+const chr=document.getElementById('chr').querySelector('img').parentNode;chr.addEventListener('click',()=>boing(chr,1.1,'50% 100%'));document.querySelector('h1').addEventListener('click',()=>boing(chr,1.1,'50% 100%'));
 const up=document.getElementById('up');addEventListener('scroll',()=>up.classList.toggle('on',scrollY>innerHeight*.8),{passive:true});
-up.addEventListener('click',()=>{boing(up);setTimeout(()=>boing(document.querySelector('.head'),.25,'50% 100%'),700)});
+up.addEventListener('click',()=>{boing(up);setTimeout(()=>boing(chr,1,'50% 100%'),700)});
 const see=new IntersectionObserver(l=>{for(const v of l)if(v.isIntersecting){boing(v.target,1.1);see.unobserve(v.target)}},{threshold:.9});
 for(const i of document.querySelectorAll('.ic'))see.observe(i);
 const nz=s=>s.normalize('NFKC').toLowerCase().replace(/[ぁ-ゖ]/g,h=>String.fromCharCode(h.charCodeAt(0)+96)).replace(/[-‐ー・]/g,'');
